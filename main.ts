@@ -29,5 +29,13 @@ if (width !== 1024 || height !== 1024) {
 
 const outDir = existsSync("/output") ? "/output" : join(process.cwd(), "output");
 mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.png"), png);
-console.log(`wrote ${join(outDir, "entry.png")} (${png.length} bytes, ${width}x${height})`);
+const outPath = join(outDir, "entry.png");
+writeFileSync(outPath, png);
+
+// Re-read what landed on disk and confirm it is byte-identical to the asset,
+// so a truncated write can never silently reach the judge.
+const written = readFileSync(outPath);
+if (!written.equals(png)) {
+  throw new Error(`output mismatch: wrote ${png.length} bytes, read back ${written.length}`);
+}
+console.log(`wrote ${outPath} (${png.length} bytes, ${width}x${height}, verified)`);
