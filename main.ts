@@ -1,7 +1,7 @@
 // One Image: A Friendly Robot Trying to Bake Bread
 // Entry program: writes the finished 1024x1024 picture to /output/entry.png.
-// The picture was generated for this bounty: a tiny flour-dusted kitchen robot
-// proudly holding a hilariously lopsided sourdough loaf with one giant bubble.
+// The picture was generated for this bounty: a friendly little robot baker
+// proudly presenting its just-baked sourdough loaf on a wooden tray.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";

@@ -8,10 +8,11 @@
 
 Entry for the make.fun bounty "One Image: A Friendly Robot Trying to Bake Bread".
 
-A tiny, earnest kitchen robot — chef hat askew, dusted head-to-toe in flour —
-proudly holds up a hilariously lopsided sourdough loaf bigger than itself,
-one giant bubble bulging from the crust, one foot slipping in the spilled flour.
-One clear comic idea: pride versus physics.
+A friendly little robot baker — chef hat on, apron tied, eyes glowing with
+pride — presents its just-baked sourdough loaf on a wooden tray, steam still
+rising from the scored golden crust. Morning light, a brick oven glowing
+behind, flour sparkling in the air: one warm, clear moment of a small baker
+showing you what it made.
 
 ## Run
 
